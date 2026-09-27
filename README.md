@@ -17,20 +17,6 @@
   &nbsp;
   <a href="https://drive.google.com/file/d/1K-VrcOVl4z2cCVxMqgtSO2OGJ46Vjqo6/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSA5aC00VjNIOXY2SDVsNyA3IDctN3pNNSAxOHYyaDE0di0ySDV6Ii8+PC9zdmc+&logoColor=white"></a>
 </td>
-  </tr>  
-  <tr>  
-    <td valign="middle">  
-      <h3>こんにちは! I’m Eric 👋</h3>  
-    </td>  
-  </tr>  
-  <tr>  
-    <td valign="middle">  
-      <br>  
-      <b>Full-Stack Developer (Javascript & Node/Express)</b> | Moringa Class of 2025<br><br>  
-      I am based in Nairobi, Kenya and deeply passionate about building end-to-end web applications. I love bridging the gap between robust, scalable backend architectures and highly interactive, minimalist user interfaces.<br><br>  
-      Currently, I'm focusing my energy on building <b>Lingofy</b> (a video calling realtime chat and social app where users can interact and teach each other languages). My daily technical playground revolves around <b>React, Javscript, Node/Express, and Tailwind CSS</b>. Whether it's designing secure RESTful APIs or crafting seamless frontend experiences, I enjoy turning complex problems into elegant web solutions.<br><br>  
-    </td>  
-  </tr>  
 </table>  
 
 ------
@@ -41,4 +27,4 @@
   </a>
 </p>
 
----
+------
